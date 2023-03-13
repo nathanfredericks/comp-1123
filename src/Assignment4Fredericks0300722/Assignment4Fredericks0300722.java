@@ -1,4 +1,4 @@
-/*
+package Assignment4Fredericks0300722;/*
  Course: COMP 1123 FA01, 2022
  Assignment 4
  Author: Nathan Fredericks
