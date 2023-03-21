@@ -24,6 +24,38 @@ public class MyArrays {
         characters = new char[charactersSize];
     }
 
+    public int[] getIntegers() {
+        return integers;
+    }
+
+    public void setIntegers(int[] integers) {
+        this.integers = integers;
+    }
+
+    public double[] getDoubles() {
+        return doubles;
+    }
+
+    public void setDoubles(double[] doubles) {
+        this.doubles = doubles;
+    }
+
+    public String[] getStrings() {
+        return strings;
+    }
+
+    public void setStrings(String[] strings) {
+        this.strings = strings;
+    }
+
+    public char[] getCharacters() {
+        return characters;
+    }
+
+    public void setCharacters(char[] characters) {
+        this.characters = characters;
+    }
+
     public void fillRandomInts(int min, int max) {
         Random generator = new Random();
         for (int i = 0; i < integers.length; i++)
