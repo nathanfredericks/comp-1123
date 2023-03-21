@@ -1,6 +1,6 @@
 /*
  Course: COMP 1123 FA01, 2022
- Assignment 6/7
+ Assignment 7/8
  Author: Nathan Fredericks
  Student ID: 0300722
  email address: 0300722f@acadiau.ca
