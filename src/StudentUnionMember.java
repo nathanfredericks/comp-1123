@@ -9,17 +9,25 @@
 */
 
 public class StudentUnionMember extends Student {
-    private final int unionID;
+    private int unionID;
 
     public StudentUnionMember(String name, String surname, double accountBalance, int studentID, int unionID, String motto) {
         super(name, surname, accountBalance, studentID, motto);
         this.unionID = unionID;
     }
 
+    public int getUnionID() {
+        return unionID;
+    }
+
+    public void setUnionID(int unionID) {
+        this.unionID = unionID;
+    }
+
     @Override
     public String toString() {
         String toReturn = super.toString();
-        toReturn += "\nUnion ID: " + unionID;
+        toReturn += "\nUnion ID: " + getUnionID();
         return toReturn;
     }
 }

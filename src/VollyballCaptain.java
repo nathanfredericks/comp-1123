@@ -9,17 +9,25 @@
 */
 
 public class VollyballCaptain extends VollyballPlayer {
-    private final int yearsServed;
+    private int yearsServed;
 
     public VollyballCaptain(String name, String surname, double accountBalance, int studentID, int athleticsID, char position, int number, int spikes, int yearsServed, String motto) {
         super(name, surname, accountBalance, studentID, athleticsID, position, number, spikes, motto);
         this.yearsServed = yearsServed;
     }
 
+    public int getYearsServed() {
+        return yearsServed;
+    }
+
+    public void setYearsServed(int yearsServed) {
+        this.yearsServed = yearsServed;
+    }
+
     @Override
     public String toString() {
         String toReturn = super.toString();
-        toReturn += "\nHas served: " + getYearsServed(yearsServed) + " as captain";
+        toReturn += "\nHas served: " + formatYearsServed(getYearsServed()) + " as captain";
         return toReturn;
     }
 }

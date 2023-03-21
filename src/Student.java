@@ -11,11 +11,11 @@
 import java.text.NumberFormat;
 
 public class Student {
-    private final String name;
-    private final String surname;
-    private final double accountBalance;
-    private final int studentID;
-    private final String motto;
+    private String name;
+    private String surname;
+    private double accountBalance;
+    private int studentID;
+    private String motto;
 
     public Student(String name, String surname, double accountBalance, int studentID, String motto) {
         this.name = name;
@@ -25,14 +25,54 @@ public class Student {
         this.motto = motto;
     }
 
-    protected static String getYearsServed(int yearsServed) {
+    public String getName() {
+        return name;
+    }
+
+    public String getSurname() {
+        return surname;
+    }
+
+    public double getAccountBalance() {
+        return accountBalance;
+    }
+
+    public int getStudentID() {
+        return studentID;
+    }
+
+    public String getMotto() {
+        return motto;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setSurname(String surname) {
+        this.surname = surname;
+    }
+
+    public void setAccountBalance(double accountBalance) {
+        this.accountBalance = accountBalance;
+    }
+
+    public void setStudentID(int studentID) {
+        this.studentID = studentID;
+    }
+
+    public void setMotto(String motto) {
+        this.motto = motto;
+    }
+
+    protected static String formatYearsServed(int yearsServed) {
         return yearsServed + " " + (yearsServed == 1 ? "year" : "years");
     }
 
     public String toString() {
         String toReturn = "";
         NumberFormat nf = NumberFormat.getCurrencyInstance();
-        toReturn += name + " " + surname + " (" + studentID + ") has balance " + nf.format(accountBalance) + "\n" + motto;
+        toReturn += getName() + " " + getSurname() + " (" + getStudentID() + ") has balance " + nf.format(getAccountBalance()) + "\n" + getMotto();
         return toReturn;
     }
 }

@@ -9,17 +9,25 @@
 */
 
 public class StudentUnionPresident extends StudentUnionMember {
-    private final int yearsServed;
+    private int yearsServed;
 
     public StudentUnionPresident(String name, String surname, double accountBalance, int studentID, int unionID, int yearsServed, String motto) {
         super(name, surname, accountBalance, studentID, unionID, motto);
         this.yearsServed = yearsServed;
     }
 
+    public int getYearsServed() {
+        return yearsServed;
+    }
+
+    public void setYearsServed(int yearsServed) {
+        this.yearsServed = yearsServed;
+    }
+
     @Override
     public String toString() {
         String toReturn = super.toString();
-        toReturn += "\nTenured for: " + getYearsServed(yearsServed);
+        toReturn += "\nTenured for: " + formatYearsServed(getYearsServed());
         return toReturn;
     }
 }

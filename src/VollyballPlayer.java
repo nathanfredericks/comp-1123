@@ -9,14 +9,38 @@
 */
 
 public class VollyballPlayer extends Player {
-    private final int number;
-    private final char position;
-    private final int spikes;
+    private int number;
+    private char position;
+    private int spikes;
 
     public VollyballPlayer(String name, String surname, double accountBalance, int studentID, int athleticsID, char position, int number, int spikes, String motto) {
         super(name, surname, accountBalance, studentID, athleticsID, motto);
         this.number = number;
         this.position = position;
+        this.spikes = spikes;
+    }
+
+    public int getNumber() {
+        return number;
+    }
+
+    public char getPosition() {
+        return position;
+    }
+
+    public int getSpikes() {
+        return spikes;
+    }
+
+    public void setNumber(int number) {
+        this.number = number;
+    }
+
+    public void setPosition(char position) {
+        this.position = position;
+    }
+
+    public void setSpikes(int spikes) {
         this.spikes = spikes;
     }
 

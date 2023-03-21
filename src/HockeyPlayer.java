@@ -9,32 +9,46 @@
 */
 
 public class HockeyPlayer extends Player {
-    private final int number;
-    private final char position;
-    protected enum ShootDirection {left, right};
-    private final ShootDirection shootDirection;
+    private int number;
+    private char position;
+    private String shootDirection;
 
-    public HockeyPlayer(String name, String surname, double accountBalance, int studentID, int athleticsID, char position, int number, ShootDirection shootDirection, String motto) {
+    public HockeyPlayer(String name, String surname, double accountBalance, int studentID, int athleticsID, char position, int number, String shootDirection, String motto) {
         super(name, surname, accountBalance, studentID, athleticsID, motto);
         this.number = number;
         this.position = position;
         this.shootDirection = shootDirection;
     }
 
-    private String getShootDirection() {
-        String toReturn = "";
-        switch (shootDirection) {
-            case left -> toReturn = "left";
-            case right -> toReturn = "right";
-        }
-        return toReturn;
+    public int getNumber() {
+        return number;
+    }
+
+    public char getPosition() {
+        return position;
+    }
+
+    public String getShootDirection() {
+        return shootDirection;
+    }
+
+    public void setNumber(int number) {
+        this.number = number;
+    }
+
+    public void setPosition(char position) {
+        this.position = position;
+    }
+
+    public void setShootDirection(String shootDirection) {
+        this.shootDirection = shootDirection;
     }
 
     @Override
     public String toString() {
         String toReturn = super.toString();
-        toReturn += "\nNumber: " + number;
-        toReturn += "\nPosition: " + position;
+        toReturn += "\nNumber: " + getNumber();
+        toReturn += "\nPosition: " + getPosition();
         toReturn += "\nShoots " + getShootDirection();
         return toReturn;
     }

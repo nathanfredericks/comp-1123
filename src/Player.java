@@ -9,16 +9,24 @@
 */
 
 public class Player extends Student {
-    private final int athleticsID;
+    private int athleticsID;
 
     public Player(String name, String surname, double accountBalance, int studentID, int athleticsID, String motto) {
         super(name, surname, accountBalance, studentID, motto);
         this.athleticsID = athleticsID;
     }
 
+    public int getAthleticsID() {
+        return athleticsID;
+    }
+
+    public void setAthleticsID(int athleticsID) {
+        this.athleticsID = athleticsID;
+    }
+
     public String toString() {
         String toReturn = super.toString();
-        toReturn += "\nAthletics ID: " + athleticsID;
+        toReturn += "\nAthletics ID: " + getAthleticsID();
         return toReturn;
     }
 }
