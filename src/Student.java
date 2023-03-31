@@ -10,7 +10,7 @@
 
 import java.text.NumberFormat;
 
-public class Student {
+public class Student implements Person {
     private String name;
     private String surname;
     private double accountBalance;
@@ -25,50 +25,53 @@ public class Student {
         this.motto = motto;
     }
 
+    protected static String formatYearsServed(int yearsServed) {
+        return yearsServed + " " + (yearsServed == 1 ? "year" : "years");
+    }
+
     public String getName() {
         return name;
-    }
-
-    public String getSurname() {
-        return surname;
-    }
-
-    public double getAccountBalance() {
-        return accountBalance;
-    }
-
-    public int getStudentID() {
-        return studentID;
-    }
-
-    public String getMotto() {
-        return motto;
     }
 
     public void setName(String name) {
         this.name = name;
     }
 
+    public String getSurname() {
+        return surname;
+    }
+
     public void setSurname(String surname) {
         this.surname = surname;
+    }
+
+    public double getAccountBalance() {
+        return accountBalance;
     }
 
     public void setAccountBalance(double accountBalance) {
         this.accountBalance = accountBalance;
     }
 
+    public int getStudentID() {
+        return studentID;
+    }
+
     public void setStudentID(int studentID) {
         this.studentID = studentID;
     }
 
+    @Override
+    public String getMotto() {
+        return motto;
+    }
+
+    @Override
     public void setMotto(String motto) {
         this.motto = motto;
     }
 
-    protected static String formatYearsServed(int yearsServed) {
-        return yearsServed + " " + (yearsServed == 1 ? "year" : "years");
-    }
-
+    @Override
     public String toString() {
         String toReturn = "";
         NumberFormat nf = NumberFormat.getCurrencyInstance();

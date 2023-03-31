@@ -9,35 +9,15 @@
 */
 
 public class VollyballPlayer extends Player {
-    private int number;
-    private char position;
     private int spikes;
 
     public VollyballPlayer(String name, String surname, double accountBalance, int studentID, int athleticsID, char position, int number, int spikes, String motto) {
-        super(name, surname, accountBalance, studentID, athleticsID, motto);
-        this.number = number;
-        this.position = position;
+        super(name, surname, accountBalance, studentID, athleticsID, position, number, motto);
         this.spikes = spikes;
-    }
-
-    public int getNumber() {
-        return number;
-    }
-
-    public char getPosition() {
-        return position;
     }
 
     public int getSpikes() {
         return spikes;
-    }
-
-    public void setNumber(int number) {
-        this.number = number;
-    }
-
-    public void setPosition(char position) {
-        this.position = position;
     }
 
     public void setSpikes(int spikes) {
@@ -47,8 +27,6 @@ public class VollyballPlayer extends Player {
     @Override
     public String toString() {
         String toReturn = super.toString();
-        toReturn += "\nNumber: " + number;
-        toReturn += "\nPosition: " + position;
         toReturn += "\nSpike count: " + spikes;
         return toReturn;
     }
